@@ -18,7 +18,7 @@ freud code contributions are recorded in the documentation "Credits."
 * [ ] Update git submodules in the `extern` directory.
 * [ ] Make sure that package requirements are consistent in `setup.py` and `requirements.txt`.
 * [ ] Reformat C++ with clang-format: `clang-format -style=file -i cpp/**/*`
-  - Last tested with clang-format 12.0.0.
+  - Last tested with clang-format 12.0.0 for release 2.3.0.
 * [ ] Update the contributors with `git shortlog -sne > contributors.txt`.
   - If any contributors are duplicated or misnamed, edit the `.mailmap` file.
 * [ ] Bump version with `bumpversion [patch|minor|major]` command.
