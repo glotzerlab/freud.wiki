@@ -40,14 +40,3 @@ git pull
 git checkout -b release/X.X.X
 git push -u origin release/X.X.X
 ```
-
-### Merge release branch
-```
-git checkout release/X.X.X
-git pull
-git checkout master
-git pull
-git merge --no-ff release/X.X.X
-git push
-git branch -d release/X.X.X
-```
