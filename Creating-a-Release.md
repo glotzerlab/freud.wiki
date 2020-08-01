@@ -18,13 +18,13 @@ freud code contributions are recorded in the documentation "Credits."
 * [ ] Update git submodules in the `extern` directory.
 * [ ] Make sure that package requirements are consistent in `setup.py` and `requirements.txt`.
 * [ ] Reformat C++ with clang-format: `clang-format -style=file -i cpp/**/*`
-* [ ] Update the contributors with `git shortlog -sne > contributors.txt`
+* [ ] Update the contributors with `git shortlog -sne > contributors.txt`.
   - If any contributors are duplicated or misnamed, edit the `.mailmap` file.
 * [ ] Bump version with `bumpversion [patch|minor|major]` command.
 * [ ] Push release branch (but don't push tags yet!).
 * [ ] Create a pull request for the release branch.
 * [ ] Check [TestPyPI](https://test.pypi.org/project/freud-analysis/) package builds and review README.
-* [ ] Push tags with `git push origin master --tags`
+* [ ] Push the new tag with `git push origin master --tags`.
 * [ ] Merge the release branch's pull request into `master`.
 * [ ] Update the [freud tarball archive](http://glotzerlab.engin.umich.edu/Downloads/freud/) using the private `tarball-generator` tool (requires private repository access and AFS webserver access).
 * [ ] Update [conda-forge feedstock](https://github.com/conda-forge/freud-feedstock/). A pull request will be automatically created by the conda-forge autotick bot within a few hours. **However, the recipe must be manually updated if dependencies have changed since the last release.**
