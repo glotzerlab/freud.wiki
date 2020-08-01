@@ -2,13 +2,6 @@
 
 Once a release due date has been established, the feature-freeze date should be communicated to all developers. Usually about 1 week prior to release.
 
-### Authors and contributors
-
-freud code contributions are recorded in the documentation "Credits."
-
-### Notes
-`bumpversion` is configured to _not_ make a tag. GitHub's release tool will make the tag when you click "Publish Release."
-
 ### Checklist
 
 * [ ] Create release branch (see instructions below).
