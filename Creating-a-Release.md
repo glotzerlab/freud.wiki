@@ -23,6 +23,7 @@ Once a release due date has been established, the feature-freeze date should be 
 
 * [ ] Bump version with `bumpversion [patch|minor|major]` command.
 * [ ] Push release branch (but don't push tags yet!).
+  - You can check this setting by running `git config push.followTags`. Make sure it's `false`, or else tags will be pushed automatically.
 * [ ] Create a pull request for the release branch.
 * [ ] Check [TestPyPI](https://test.pypi.org/project/freud-analysis/) package builds and review README.
 * [ ] Push the new tag with `git push origin master --tags`.
