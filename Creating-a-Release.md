@@ -15,8 +15,7 @@ Once a release due date has been established, the feature-freeze date should be 
   - All significant new features should have examples.
 * [ ] Make sure that package requirements are consistent in `setup.py` and `requirements.txt`.
 * [ ] Make sure that Installation instructions are up to date (check dependencies).
-* [ ] Reformat C++ with clang-format: `clang-format -style=file -i cpp/**/*`
-  - Last tested with clang-format 12.0.0 for release 2.3.0.
+* [ ] Run C++ pre-commit hooks locally: `pre-commit run -c .pre-commit-config-cpp.yaml --all-files --show-diff-on-failure`
 * [ ] Update the contributors with `git shortlog -sne > contributors.txt`.
   - If any contributors are duplicated or misnamed, edit the `.mailmap` file.
 
