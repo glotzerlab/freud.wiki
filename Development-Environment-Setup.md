@@ -9,15 +9,16 @@ conda config --add channels conda-forge
 
 # Create the conda environment for freud-dev
 conda create --yes -n freud-dev \
-    cython tbb tbb-devel numpy scipy \
+    cmake scikit-build \
+    cython tbb tbb-devel \
+    numpy scipy rowan sympy \
+    pre-commit flake8 \
     sphinx sphinx_rtd_theme \
-    matplotlib bokeh pillow \
+    matplotlib-base bokeh pillow \
     ipython ipykernel jupyterlab \
-    tqdm flake8
+    garnett gsd MDAnalysis tqdm
+    
 
 # Activate the environment
-source activate freud-dev
-
-# Pins numpy at the blas version
-echo "blas=*=openblas" > $CONDA_PREFIX/conda-meta/pinned
+conda activate freud-dev
 ```
