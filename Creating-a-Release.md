@@ -26,13 +26,14 @@ Once a release due date has been established, the feature-freeze date should be 
 
 #### Release
 
-* [ ] Bump version with `bumpversion [patch|minor|major]` command.
-* [ ] Push release branch (but don't push tags yet!).
-  - You can check this setting by running `git config push.followTags`. Make sure it's `false`, or else tags will be pushed automatically.
+* [ ] Merge master into release branch.
+* [ ] Bump version with `bumpversion [patch|minor|major]` command. Bumpversion is configured NOT to make a tag. The tag will be made when the GitHub release is published.
+* [ ] Push release branch.
 * [ ] Create a pull request for the release branch.
 * [ ] Check [TestPyPI](https://test.pypi.org/project/freud-analysis/) package builds and review README.
-* [ ] Push the new tag with `git push origin master --tags`.
+* [ ] Draft release on GitHub: Go to the "Releases" page from the sidebar on the repo home page, and click "Draft a new release." Put the new changelog entries in the description, see past releases for formatting. Add the tag name `vX.Y.Z`. **Click "Save draft", not "Publish release" for now.**
 * [ ] Merge the release branch's pull request into `master`.
+* [ ] Publish release on GitHub from `master` (which should be pointing to the commit from the merged PR).
 
 #### Post-release
 
