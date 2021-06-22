@@ -38,9 +38,9 @@ Once a release due date has been established, the feature-freeze date should be 
 
 * [ ] Update the [freud tarball archive](http://glotzerlab.engin.umich.edu/Downloads/freud/) using the private `tarball-generator` tool (requires private repository access and AFS webserver access).
 * [ ] Update [conda-forge feedstock](https://github.com/conda-forge/freud-feedstock/). A pull request will be automatically created by the conda-forge autotick bot within a few hours. **However, the recipe must be manually updated if dependencies have changed since the last release.**
-* [ ] Verify that ReadTheDocs, PyPI, and conda-forge have been updated.
-  - conda-forge may take 1 hour or so after the PR is merged for the CDN to update).
-* [ ] Notify the Glotzer group via Slack and post the changelog on the [freud-users](https://groups.google.com/forum/#!forum/freud-users) Google Group.
+* [ ] Verify that ReadTheDocs, PyPI, and conda-forge have been updated to the newest version.
+  - conda-forge may take 1 hour or so after the feedstock PR is merged for the CDN to update.
+* [ ] Notify the Glotzer group via Slack and post the changelog on the [freud-users](https://groups.google.com/forum/#!forum/freud-users) Google Group. Follow the template from previous release notifications.
 
 ### Create release branch
 
