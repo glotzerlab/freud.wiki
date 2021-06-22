@@ -6,18 +6,23 @@ Once a release due date has been established, the feature-freeze date should be 
 
 #### Pre-release
 
-* [ ] Create release branch (see instructions below).
+* [ ] Review open pull requests, issues, and milestones.
+  Before making a release, every issue or pull request assigned to that release version should be completed or moved to a later milestone.
+  Additionally, all resolved issues and merged pull requests since the last release should be assigned to the current milestone.
+  Some exceptions can be made for simplicity, e.g. automated updates from Dependabot don't need to be assigned to the milestone.
+* [ ] Create release branch, numbered according to [Semantic Versioning](https://semver.org/spec/v2.0.0.html) (see instructions below).
 * [ ] Finalize changelog entries (review recent commits and pull requests to ensure completeness).
   - The changelog headers are `Added`, `Fixed`, `Changed`, `Deprecated`, and `Removed` (in that order).
-* [ ] Update version and release date in changelog.
-* [ ] Update git submodules in the `extern` directory.
-* [ ] Update freud-examples submodule in `doc/source/gettingstarted/examples`.
+* [ ] Update version and release date in changelog from `next` to `vX.Y.Z - YYYY-MM-DD`.
+* [ ] Update git submodules in the `extern` directory (code example below).
+* [ ] Update freud-examples submodule in `doc/source/gettingstarted/examples` (code example below).
   - All significant new features should have examples.
 * [ ] Make sure that package requirements are consistent in `setup.py` and `requirements.txt`.
+* [ ] Review Python version support (e.g. adding tests for new versions, dropping old versions no sooner than allowed by [NEP 29](https://numpy.org/neps/nep-0029-deprecation_policy.html).
 * [ ] Make sure that Installation instructions are up to date (check dependencies).
-* [ ] Run C++ pre-commit hooks locally: `pre-commit run -c .pre-commit-config-cpp.yaml --all-files --show-diff-on-failure`
+* [ ] Update and run pre-commit hooks, see below for code. This is typically handled by CI (which requires pre-commit hooks to succeed), but updated hooks may require a re-run.
 * [ ] Update the contributors with `git shortlog -sne > contributors.txt`.
-  - If any contributors are duplicated or misnamed, edit the `.mailmap` file.
+  - Check the `git diff` for that file. If any contributors are listed twice or misnamed, update the `.mailmap` file so that all contributors are recognized under a canonical name and email. Then re-run the previous command.
 
 #### Release
 
@@ -38,10 +43,37 @@ Once a release due date has been established, the feature-freeze date should be 
 * [ ] Notify the Glotzer group via Slack and post the changelog on the [freud-users](https://groups.google.com/forum/#!forum/freud-users) Google Group.
 
 ### Create release branch
-```
+
+```bash
 git fetch origin
 git checkout master
 git pull
 git checkout -b release/X.X.X
 git push -u origin release/X.X.X
+```
+
+
+### How to update submodules
+
+Example for the ``freud-examples`` submodule:
+
+```bash
+# Update freud-examples submodule:
+cd doc/source/gettingstarted/examples
+git pull
+git checkout master
+# Then go to the repository root and commit the changes.
+```
+
+### Running pre-commit updates and hooks
+
+```bash
+# Update pre-commit hooks
+pre-commit autoupdate
+
+# Apply default pre-commit hooks (Python and generic formatters)
+pre-commit run --all-files
+
+# Apply C++ pre-commit hooks (requires local installation of clang-format and other tools)
+pre-commit run --all-files --hook-stage manual
 ```
