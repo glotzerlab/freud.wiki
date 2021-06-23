@@ -10,7 +10,7 @@ Once a release due date has been established, the feature-freeze date should be 
   Before making a release, every issue or pull request assigned to that release version should be completed or moved to a later milestone.
   Additionally, all resolved issues and merged pull requests since the last release should be assigned to the current milestone.
   Some exceptions can be made for simplicity, e.g. automated updates from Dependabot don't need to be assigned to the milestone.
-* [ ] Create release branch, numbered according to [Semantic Versioning](https://semver.org/spec/v2.0.0.html) (see instructions below).
+* [ ] Create release branch named `release/X.Y.Z`, numbered according to [Semantic Versioning](https://semver.org/spec/v2.0.0.html) (see commands below).
 * [ ] Finalize changelog entries (review recent commits and pull requests to ensure completeness).
   - The changelog headers are `Added`, `Fixed`, `Changed`, `Deprecated`, and `Removed` (in that order).
 * [ ] Update version and release date in changelog from `next` to `vX.Y.Z - YYYY-MM-DD`.
@@ -49,8 +49,8 @@ Once a release due date has been established, the feature-freeze date should be 
 git fetch origin
 git checkout master
 git pull
-git checkout -b release/X.X.X
-git push -u origin release/X.X.X
+git checkout -b release/X.Y.Z
+git push -u origin release/X.Y.Z
 ```
 
 
