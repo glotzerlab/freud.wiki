@@ -19,7 +19,7 @@ Once a release due date has been established, the feature-freeze date should be 
   - All significant new features should have examples.
 * [ ] Make sure that package requirements are consistent in `setup.py` and `requirements.txt`.
 * [ ] Review Python version support (such as adding CI builds for new versions, dropping old versions no sooner than allowed by [NEP 29](https://numpy.org/neps/nep-0029-deprecation_policy.html)).
-* [ ] Make sure that Installation instructions are up to date (check dependencies).
+* [ ] Make sure that [installation instructions](https://freud.readthedocs.io/en/latest/gettingstarted/installation.html) are up to date (check dependencies).
 * [ ] Update and run pre-commit hooks, see below for code. This is typically handled by CI (which requires pre-commit hooks to succeed), but updated hooks may require a re-run.
 * [ ] Update the contributors with `git shortlog -sne > contributors.txt`.
   - Check the `git diff` for that file. If any contributors are listed twice or misnamed, update the `.mailmap` file so that all contributors are recognized under a canonical name and email. Then re-run the previous command.
