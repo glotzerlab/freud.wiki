@@ -18,7 +18,7 @@ Once a release due date has been established, the feature-freeze date should be 
 * [ ] Update freud-examples submodule in `doc/source/gettingstarted/examples` (code example below).
   - All significant new features should have examples.
 * [ ] Make sure that package requirements are consistent in `setup.py` and `requirements.txt`.
-* [ ] Review Python version support (e.g. adding tests for new versions, dropping old versions no sooner than allowed by [NEP 29](https://numpy.org/neps/nep-0029-deprecation_policy.html).
+* [ ] Review Python version support (such as adding CI builds for new versions, dropping old versions no sooner than allowed by [NEP 29](https://numpy.org/neps/nep-0029-deprecation_policy.html)).
 * [ ] Make sure that Installation instructions are up to date (check dependencies).
 * [ ] Update and run pre-commit hooks, see below for code. This is typically handled by CI (which requires pre-commit hooks to succeed), but updated hooks may require a re-run.
 * [ ] Update the contributors with `git shortlog -sne > contributors.txt`.
