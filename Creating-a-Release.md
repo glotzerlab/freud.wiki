@@ -9,6 +9,7 @@
 * [ ] Create release branch named `release/X.Y.Z`, numbered according to [Semantic Versioning](https://semver.org/spec/v2.0.0.html) (see commands below).
 * [ ] Finalize changelog entries (review recent commits and pull requests to ensure completeness).
   - The changelog headers are `Added`, `Fixed`, `Changed`, `Deprecated`, and `Removed` (in that order).
+* [ ] run `prek autoupdate`
 * [ ] Update version and release date in changelog from `next` to `vX.Y.Z - YYYY-MM-DD`.
 * [ ] Update git submodules in the `extern` directory (code example below).
 * [ ] Update freud-examples submodule in `doc/source/gettingstarted/examples` (code example below).
